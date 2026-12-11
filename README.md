@@ -3,20 +3,19 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=600&lines=AI+Automation+Engineer;LLM+Applications+%7C+RAG+%7C+Tool+Calling;Python+%7C+FastAPI+%7C+scikit-learn+%7C+TensorFlow;MBA+%E2%80%A2+4+years+in+Business+Development" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2C9CDB&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+AI+Automation;LLM+Apps+%7C+AI+Agents+%7C+RAG+%7C+Tool+Calling;Python+%7C+FastAPI+%7C+Ollama+%7C+Multi-Agent;MBA+%E2%80%A2+4+years+in+Business+Development" alt="typing" />
 </p>
 
 ---
 
 ## 👋 About Me
 
-MBA-qualified business and strategy consultant **moving into AI Automation Engineering**: I build LLM applications and AI-powered tools, on a solid machine learning foundation.
+MBA-qualified business consultant turned **AI engineer**: I build LLM applications end to end (voice assistants, multi-agent systems and offline RAG), with accuracy enforced in code and measured by automated evaluations.
 
 - 🍽️ 4 years of business development experience in the **restaurant & F&B sector**
 - 🤖 Certified in **Machine Learning A-Z** (Udemy, SuperDataScience — 2026)
-- ☁️ Building, automating, and monitoring ML workflows on **AWS**
 - 💡 I turn business problems into AI and ML solutions — and explain the results to decision-makers
-- 🌍 Arabic (Native) · English (Fluent) · German (A2)
+- 🌍 Arabic · English (Fluent) · German · French
 - 📍 Cairo, Egypt
 
 ---
@@ -25,6 +24,8 @@ MBA-qualified business and strategy consultant **moving into AI Automation Engin
 
 | Project | What it does | Result | Links |
 |---|---|---|---|
+| 🎙️ **[Menem](https://github.com/salemyousry4-design/menem-bot)** | AI voice ordering assistant for a restaurant: customers order by voice in Egyptian Arabic from a QR code; the LLM calls ordering tools while prices are computed in code | **15/15** live evaluation · ~50% lower model cost | [Video & screenshots](https://github.com/salemyousry4-design/menem-bot) |
+| 🧊 **[BTIC: Break The Ice](https://github.com/salemyousry4-design/BTIC-DEMO-TUTOR)** | Offline multi-agent AI tutor (6 agents) that teaches from any PDF in Arabic or English; hybrid search, quotes verified word for word in code | **10/10** accuracy exam · 100% local | [Demo video](https://github.com/salemyousry4-design/BTIC-DEMO-TUTOR) |
 | ✈️ **[Sky Sync AI](https://github.com/salemyousry4-design/skysync-ai-demo)** | Offline, real-time maintenance & readiness system for a helicopter fleet: 6 role-based workflows, explainable health score, AI assistant that cites its sources | 55 automated tests · runs on a LAN with no internet | [Live demo](https://salemyousry4-design.github.io/skysync-ai-demo/) |
 | 🎗️ **[Breast Cancer Prediction](https://github.com/salemyousry4-design/Data-classification-by-using-xgboost)** | XGBoost vs 3 other models with 10-fold CV, deployed as a live app | **97.1%** accuracy · **100%** malignant recall | [Live app](https://data-classification-by-using-xgboost-hwbathwdbxd2m78n7djsgs.streamlit.app/) |
 | 🐾 **[Cat vs Dog Classifier](https://github.com/salemyousry4-design/cnn-for-cat-or-dog-classifier)** | CNN from scratch vs MobileNetV2 transfer learning on 8,000 images, upload-a-photo app | **98%** transfer learning · **89.5%** from scratch | [Code](https://github.com/salemyousry4-design/cnn-for-cat-or-dog-classifier) |
@@ -38,11 +39,11 @@ MBA-qualified business and strategy consultant **moving into AI Automation Engin
 
 | Area | Topics |
 |------|--------|
-| **AI / LLM** | Retrieval-Augmented Generation · Tool Calling · Structured Outputs · Local LLMs (Ollama) · AI Automation |
-| **Software** | Python · FastAPI · WebSockets · SQLite · pytest · Docker · GitHub Actions |
+| **AI / LLM** | AI Agents & Multi-Agent Workflows · Tool Calling · Retrieval-Augmented Generation · Structured Outputs · LLM Evaluation · Local LLMs (Ollama) · Speech-to-Text & TTS |
+| **Software** | Python · FastAPI · Flask · Gradio · WebSockets · SQLite · pytest · Docker · GitHub Actions |
 | **Machine Learning** | Regression · Classification · Clustering · Association Rule Learning · Reinforcement Learning |
 | **Advanced** | NLP · Deep Learning · Dimensionality Reduction (PCA, LDA, Kernel PCA) · Model Selection & XGBoost |
-| **MLOps on AWS** | ML Development & Deployment · CI/CD Pipelines · Monitoring & Maintenance |
+| **Learning now** | n8n · LangChain · LangGraph · OpenAI Agents SDK · MCP · Vector Databases · AWS |
 | **Business** | Go-to-Market Strategy · Feasibility Studies · Financial Modeling · B2B Growth · Market Research |
 
 ---
@@ -50,7 +51,7 @@ MBA-qualified business and strategy consultant **moving into AI Automation Engin
 ## 🛠️ Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,aws,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,flask,docker,sqlite,tensorflow,git,github,vscode&theme=dark" />
 </p>
 
 <p align="left">
@@ -70,6 +71,7 @@ MBA-qualified business and strategy consultant **moving into AI Automation Engin
 
 ## 🎓 Education & Certification
 
+- 📘 **LLM Engineering: Master AI, LLMs & Agents** (Ed Donner, Udemy) · in progress
 - 🏅 **Machine Learning A-Z: ML, DL, AI with AWS & Python** — Udemy, SuperDataScience · 49.5 hrs · Oct 2026
   [View credential](https://ude.my/UC-4a4fad90-7b21-4dd7-b2ca-e6ed757c9feb)
 - 🎓 **MBA — Technology Management & Strategic Business Growth** — AASTMT, Cairo · 2023
